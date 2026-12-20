@@ -24,4 +24,4 @@ A simple Android currency converter app that converts USD to GHS, EUR, or GBP us
 
 ## Notes
 - Internet access is required (the app declares the `INTERNET` permission in `AndroidManifest.xml`).
-- The app shows a progress indicator while fetching rates and displays clear Toast/status messages for invalid input, network issues, or API errors..
+- The app shows a progress indicator while fetching rates and displays clear Toast/status messages for invalid input, network issues, or API errors...
